@@ -1,58 +1,128 @@
-# Nilkanth Patil - Portfolio (Portfolio Fest 2K26)
+# Nilkanth Patil — Personal Portfolio
 
-A personal developer portfolio built from scratch with plain HTML, CSS and JavaScript.
-No frameworks, no build step, no installs.
+A responsive personal developer portfolio built from scratch using **HTML, CSS and vanilla JavaScript**. It introduces me as a Computer Science and Engineering student and presents my skills, projects, education, achievements and contact links.
 
-## Run it on your computer
+> **Portfolio Fest 2K26** — GDG on Campus, TKIET
 
-1. Unzip the folder.
-2. Open it in VS Code (File > Open Folder).
-3. Install the **Live Server** extension, then right-click `index.html` > **Open with Live Server**.
+## Live Demo
 
-(You can also double-click `index.html`. It works, but Live Server refreshes the page for you when you save.)
+**Coming soon:** The portfolio will be publicly hosted after deployment.
 
-## Folder guide
+## About the Portfolio
 
-| File or folder | What it does |
-|---|---|
-| `index.html` | All the content: every section of the page |
-| `css/base.css` | Colours, fonts, text sizes (change the look here first) |
-| `css/layout.css` | How sections and grids are arranged |
-| `css/components.css` | How each piece looks: header, buttons, cards, footer |
-| `js/main.js` | Mobile menu and the highlighted nav link |
-| `assets/fonts/` | The two fonts, stored locally so the site needs no internet fonts |
-| `assets/images/favicon.svg` | The small icon in the browser tab |
+The website is designed with a clean, minimal light theme and adapts to desktop, tablet and mobile screens.
 
-## Files you can replace
+### Sections
 
-- **Resume:** `assets/docs/Nilkanth_Patil_Resume.pdf` (replace the file, keep the same name).
-- **Photo:** `assets/images/nilkanth.jpg` (portrait, 640 x 800 px).
-- **Certificates:** `assets/certificates/` (one PDF per achievement card).
+- **Home:** Introduction and links to key portfolio content.
+- **About:** A short introduction and background.
+- **Skills:** Current programming skills.
+- **Projects:** Selected academic and personal projects.
+- **Education:** Academic background and results.
+- **Achievements:** Selected academic and extracurricular achievements.
+- **Contact:** Links for getting in touch.
 
-After replacing any file, click its button on the page once to check that it opens.
+### Highlights
 
-## Other things you can edit
+- Responsive layout for different screen sizes.
+- Mobile navigation menu.
+- Active navigation link highlighting while scrolling.
+- Locally stored font files.
+- Resume and certificate links.
+- Semantic HTML and accessible navigation features.
 
-- **New skills**: search `HOW TO ADD A SKILL LATER`.
-- **New achievements**: search `HOW TO ADD AN ACHIEVEMENT LATER`.
+## Built With
 
-## Put it online (GitHub Pages)
+- **HTML5** — page structure and content.
+- **CSS3** — layout, styling and responsive design.
+- **JavaScript** — mobile navigation and active section highlighting.
 
-1. On github.com, create a new **public** repository, for example `portfolio`.
-2. In the folder, run:
-   ```
-   git init
-   git add .
-   git commit -m "Add portfolio website"
-   git branch -M main
-   git remote add origin https://github.com/pnilkanth-cell/portfolio.git
-   git push -u origin main
-   ```
-3. On GitHub open **Settings > Pages**. Under "Build and deployment" choose **Deploy from a branch**, select `main` and `/ (root)`, then **Save**.
-4. After about a minute your site is live at `https://pnilkanth-cell.github.io/portfolio/`.
-5. Open that link on your phone and your computer, then submit it in the official Google Form.
+No frontend framework, package manager or build step is required.
+
+## Project Structure
+
+```text
+Personal-Portfolio/
+├── index.html
+├── README.md
+├── .gitignore
+├── css/
+│   ├── base.css
+│   ├── layout.css
+│   └── components.css
+├── js/
+│   └── main.js
+└── assets/
+    ├── certificates/
+    │   ├── debate-3rd-prize.pdf
+    │   └── first-year-4th-rank.pdf
+    ├── docs/
+    │   └── Nilkanth_Patil_Resume.pdf
+    ├── fonts/
+    │   ├── bricolage-grotesque-latin-wght-normal.woff2
+    │   └── jetbrains-mono-latin-wght-normal.woff2
+    └── images/
+        ├── favicon.svg
+        └── nilkanth.jpg
+```
+
+## Run Locally
+
+You can run this project without installing any dependencies.
+
+### Option 1: Open directly
+
+1. Download or clone this repository.
+2. Open the project folder.
+3. Double-click `index.html` to open it in your browser.
+
+### Option 2: Use VS Code and Live Server
+
+1. Open the project folder in Visual Studio Code.
+2. Install the **Live Server** extension if it is not already installed.
+3. Right-click `index.html`.
+4. Select **Open with Live Server**.
+
+## Customize the Website
+
+- **Main content:** Edit `index.html`.
+- **Colours, fonts and base styles:** Edit `css/base.css`.
+- **Section layout:** Edit `css/layout.css`.
+- **Components and responsive styling:** Edit `css/components.css`.
+- **Navigation behaviour:** Edit `js/main.js`.
+- **Profile photo:** Replace `assets/images/nilkanth.jpg` while keeping the same filename, or update its path in `index.html`.
+- **Resume:** Replace `assets/docs/Nilkanth_Patil_Resume.pdf` and keep the same filename, or update the link in `index.html`.
+- **Certificates:** Add certificate PDFs to `assets/certificates/` and update their links in `index.html`.
+
+After changing any asset, test its link on the website. Only add accurate, up-to-date personal details and achievements.
+
+## Deploy with GitHub Pages
+
+This repository is named **Personal-Portfolio**.
+
+1. Push the project files to the `main` branch of this repository.
+2. Open the repository on GitHub.
+3. Go to **Settings → Pages**.
+4. Under **Build and deployment**, choose **Deploy from a branch**.
+5. Select branch `main` and folder `/ (root)`, then click **Save**.
+6. Wait for GitHub Pages to finish publishing.
+
+If GitHub Pages is enabled for this repository, the expected project URL is:
+
+`https://pnilkanth-cell.github.io/Personal-Portfolio/`
+
+Check the URL shown in **Settings → Pages** after deployment and use that confirmed URL as the live demo.
+
+## Repository
+
+[GitHub — Personal-Portfolio](https://github.com/pnilkanth-cell/Personal-Portfolio)
 
 ## Credits
 
-- Fonts: Bricolage Grotesque and JetBrains Mono (SIL Open Font License 1.1).
-- Icons: Bootstrap Icons (MIT licence).
+- **Bricolage Grotesque** and **JetBrains Mono** fonts — SIL Open Font License 1.1.
+- **Bootstrap Icons** — MIT License.
+
+---
+## Author
+
+Made by **Nilkanth Patil**.
