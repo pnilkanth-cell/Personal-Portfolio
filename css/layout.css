@@ -1,0 +1,173 @@
+/* ==========================================================================
+   layout.css
+   What lives here: how things are arranged on the page (containers,
+   section spacing and grids). Colours and card looks are in components.css.
+
+   Breakpoints used in this project:
+     52em (832px)  - the menu switches between hamburger and full bar
+     48em (768px)  - two-column cards start
+     56em (896px)  - two-column hero, about and contact start
+   ========================================================================== */
+
+/* Keeps content centred and gives equal side space on every screen */
+.container {
+  width: min(100% - 2 * var(--gutter), var(--max-width));
+  margin-inline: auto;
+}
+
+/* Every content section shares the same vertical spacing */
+.section {
+  padding-block: clamp(4rem, 9vw, 7rem);
+}
+
+/* A soft band so sections do not all look the same */
+.section-alt {
+  background: var(--surface);
+  border-block: 1px solid var(--line);
+}
+
+.section-head {
+  max-width: 40rem;
+  margin-bottom: clamp(2rem, 5vw, 3.5rem);
+}
+
+.section-head h2 {
+  margin-top: 0.5rem;
+}
+
+.section-intro {
+  margin-top: 1rem;
+  max-width: 38rem;
+}
+
+/* ---------- Header layout ---------- */
+.nav-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: var(--header-h);
+}
+
+/* ---------- Hero layout ---------- */
+.hero {
+  position: relative;
+  isolation: isolate;
+  padding-block: clamp(3rem, 8vw, 6rem) clamp(4rem, 9vw, 7rem);
+}
+
+.hero-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.5rem, 6vw, 3.5rem);
+  align-items: center;
+}
+
+/* ---------- About layout ---------- */
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  align-items: start;
+}
+
+.about-text,
+.about-photo,
+.facts {
+  min-width: 0;
+}
+
+.facts {
+  grid-column: 1 / -1;
+}
+
+/* ---------- Card grids (they add columns only when there is room) ---------- */
+.skill-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.25rem;
+}
+
+.project-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 1.5rem;
+}
+
+/* ---------- Learning layout ---------- */
+.learning-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* ---------- Contact layout ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: start;
+}
+
+/* ---------- Footer layout ---------- */
+.footer-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2rem;
+  padding-block: 3rem 2rem;
+}
+
+.footer-bottom {
+  padding-block: 1.25rem 2rem;
+  border-top: 1px solid var(--line);
+}
+
+/* ---------- Larger screens ---------- */
+@media (min-width: 40em) {
+  .skill-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 48em) {
+  .project-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: minmax(0, 1.4fr) repeat(2, minmax(0, 1fr));
+    gap: 2.5rem;
+  }
+}
+
+@media (min-width: 56em) {
+  .skill-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .hero-grid {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 5vw, 4.5rem);
+  }
+
+  .about-grid {
+    grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 5vw, 4rem) clamp(2.5rem, 6vw, 5rem);
+    align-items: center;
+  }
+
+  .about-photo {
+    justify-self: end;
+  }
+
+  .learning-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.4fr);
+    gap: clamp(2.5rem, 6vw, 5rem);
+  }
+
+  .contact-grid {
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    gap: clamp(2.5rem, 6vw, 5rem);
+  }
+}
